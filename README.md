@@ -45,29 +45,17 @@ Atualmente, estou aprimorando meus conhecimentos em **Front-end**, enquanto tamb
 
 ## 🚀 Projetos em desenvolvimento
 
-### 🗺️ Caminhos e Sabores de Lavrinhas
+### 🗺️ Explora Lavrinhas
 
 Projeto de TCC voltado à valorização do turismo e da gastronomia de Lavrinhas, conectando visitantes, estabelecimentos e pontos turísticos da cidade por meio de uma plataforma digital.
 
-### 📚 Biblioteca Pessoal
+### 📚 Livrume
 
 Sistema para organizar livros lidos, livros em leitura e títulos que o usuário deseja ler, com cadastro, edição, visualização e gerenciamento das informações.
 
 ### 🍽️ Rena’s Bar e Restaurante
 
 Landing page institucional responsiva criada para apresentar o restaurante, seus pratos, sua história, galeria, informações de contato e localização.
-
----
-
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&locale=pt-br&hide_border=true" alt="Estatísticas do GitHub"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&locale=pt-br&hide_border=true" alt="Linguagens mais utilizadas"/>
-
-</div>
 
 ---
 
